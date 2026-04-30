@@ -1,0 +1,22 @@
+# Obsidian local settings
+.obsidian/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Local/private working files
+_private/
+.local/
+.local_state/
+
+# Logs
+*.log
